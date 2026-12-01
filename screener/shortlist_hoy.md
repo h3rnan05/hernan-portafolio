@@ -1,4 +1,4 @@
-# Shortlist del día — 2026-11-27 20:53 UTC
+# Shortlist del día — 2026-12-01 01:24 UTC
 
 Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
@@ -28,11 +28,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 18%
+- Volatilidad implícita actual: 17%
 - Volatilidad histórica: 15%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-03-01
-- Movimiento esperado: ±$31.70 (~5.5%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$32.39 (~5.6%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -71,7 +71,7 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 21%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$25.97 (~8.9%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$27.39 (~9.4%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -110,7 +110,7 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 22%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$24.80 (~6.9%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$26.75 (~7.5%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -149,7 +149,7 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 17%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$6.68 (~6.9%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$6.90 (~7.1%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -184,11 +184,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 24%
+- Volatilidad implícita actual: 23%
 - Volatilidad histórica: 19%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$31.13 (~5.7%) hacia el vencimiento del 2026-12-18 (21 días)
+- Movimiento esperado: ±$44.13 (~8.1%) hacia el vencimiento del 2027-01-15 (45 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -223,11 +223,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 34%
+- Volatilidad implícita actual: 32%
 - Volatilidad histórica: 25%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-27
-- Movimiento esperado: ±$32.78 (~10.3%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$32.52 (~10.2%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -262,11 +262,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 25%
+- Volatilidad implícita actual: 24%
 - Volatilidad histórica: 19%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-20
-- Movimiento esperado: ±$24.15 (~5.9%) hacia el vencimiento del 2026-12-18 (21 días)
+- Movimiento esperado: ±$34.43 (~8.5%) hacia el vencimiento del 2027-01-15 (45 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -301,11 +301,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 26%
+- Volatilidad implícita actual: 25%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$52.19 (~7.8%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$54.81 (~8.2%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -340,11 +340,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 23%
+- Volatilidad implícita actual: 22%
 - Volatilidad histórica: 18%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-02
-- Movimiento esperado: ±$21.31 (~5.6%) hacia el vencimiento del 2026-12-18 (21 días)
+- Movimiento esperado: ±$29.20 (~7.7%) hacia el vencimiento del 2027-01-15 (45 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -379,11 +379,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 24%
+- Volatilidad implícita actual: 25%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-26
-- Movimiento esperado: ±$32.02 (~7.5%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$33.96 (~7.9%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -418,17 +418,17 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 32%
+- Volatilidad implícita actual: 31%
 - Volatilidad histórica: 35%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-02
-- Movimiento esperado: ±$46.04 (~9.7%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$48.12 (~10.2%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $1,745 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $1,493 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $492.45 (strike + prima pagada)
+- Breakeven: $489.93 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -457,11 +457,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 28%
+- Volatilidad implícita actual: 45%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$35.74 (~8.5%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$61.53 (~14.6%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -496,11 +496,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 35%
+- Volatilidad implícita actual: 37%
 - Volatilidad histórica: 29%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$149.90 (~10.8%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$166.02 (~11.9%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -535,11 +535,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 33%
+- Volatilidad implícita actual: 27%
 - Volatilidad histórica: 22%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$7.86 (~10.2%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$6.59 (~8.6%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -574,11 +574,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 35%
+- Volatilidad implícita actual: 32%
 - Volatilidad histórica: 26%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$38.72 (~8.4%) hacia el vencimiento del 2026-12-18 (21 días)
+- Movimiento esperado: ±$51.84 (~11.3%) hacia el vencimiento del 2027-01-15 (45 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -613,18 +613,18 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 22%
+- Volatilidad implícita actual: 21%
 - Volatilidad histórica: 21%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-22
-- Movimiento esperado: ±$11.43 (~6.6%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$11.70 (~6.8%) hacia el vencimiento del 2027-01-08 (38 días)
 
-*Estrategia posible a investigar: Covered Call*
-- Razón: La volatilidad implícita alta encarece las primas de las opciones.
-- Riesgo máximo: El riesgo de tener las 100 acciones (pueden caer a $0), reducido por la prima recibida al vender la call.
-- Ganancia máxima: (Strike vendido − precio de compra de la acción) + prima recibida -- se limita si la acción sube por encima del strike.
-- Breakeven: Precio de compra de la acción − prima recibida.
-- Nota educativa: Vender una call sobre acciones que ya se poseen. Genera ingreso por la prima, pero limita la ganancia si la acción sube mucho por encima del strike vendido.
+*Estrategia posible a investigar: Long Call*
+- Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
+- Riesgo máximo: $388 (prima pagada por 1 contrato, 100 acciones)
+- Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
+- Breakeven: $178.88 (strike + prima pagada)
+- Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
@@ -652,11 +652,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 33%
+- Volatilidad implícita actual: 32%
 - Volatilidad histórica: 20%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-08
-- Movimiento esperado: ±$8.64 (~7.8%) hacia el vencimiento del 2026-12-18 (21 días)
+- Movimiento esperado: ±$12.43 (~11.3%) hacia el vencimiento del 2027-01-15 (45 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -691,11 +691,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 29%
+- Volatilidad implícita actual: 28%
 - Volatilidad histórica: 26%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$19.16 (~7.0%) hacia el vencimiento del 2026-12-18 (21 días)
+- Movimiento esperado: ±$26.80 (~9.8%) hacia el vencimiento del 2027-01-15 (45 días)
 
 *Estrategia posible a investigar: Iron Condor*
 - Razón: La volatilidad implícita alta hace más atractivo vender prima con riesgo definido que comprarla.
@@ -706,7 +706,7 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 19. The Walt Disney Company (DIS) — 76/100
+## 19. The Walt Disney Company (DIS) — 75/100
 *Entertainment*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -734,7 +734,7 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 24%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-01
-- Movimiento esperado: ±$9.64 (~7.6%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$10.10 (~7.9%) hacia el vencimiento del 2027-01-08 (38 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -769,11 +769,11 @@ Analicé **494** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 34%
+- Volatilidad implícita actual: 41%
 - Volatilidad histórica: 22%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2026-12-17
-- Movimiento esperado: ±$23.87 (~10.4%) hacia el vencimiento del 2026-12-31 (34 días)
+- Movimiento esperado: ±$26.83 (~11.7%) hacia el vencimiento del 2026-12-31 (30 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
