@@ -1,14 +1,29 @@
 {
-  "fecha": "2026-12-08T01:34:46+00:00",
+  "fecha": "2026-12-08T23:19:22+00:00",
   "universo_escaneado": 492,
   "shortlist": [
     {
+      "ticker": "AAPL",
+      "score": 82.1,
+      "sector": "Technology",
+      "sub_scores": {
+        "momentum": 81.5,
+        "tendencia": 99.8,
+        "baja_vol": 85.5,
+        "liquidez": 99.4,
+        "calidad": 97.6,
+        "valor": 2.4
+      },
+      "nombre": "Apple Inc.",
+      "industria": "Consumer Electronics"
+    },
+    {
       "ticker": "BRK-B",
-      "score": 82.5,
+      "score": 81.8,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 74.9,
-        "tendencia": 95.1,
+        "momentum": 72.5,
+        "tendencia": 95.3,
         "baja_vol": 99.4,
         "liquidez": 95.1,
         "calidad": 43.7,
@@ -18,29 +33,29 @@
       "industria": "Insurance - Diversified"
     },
     {
-      "ticker": "MSI",
-      "score": 80.6,
-      "sector": "Technology",
+      "ticker": "AMGN",
+      "score": 81.2,
+      "sector": "Healthcare",
       "sub_scores": {
-        "momentum": 96.7,
-        "tendencia": 80.7,
-        "baja_vol": 95.3,
-        "liquidez": 70.5,
-        "calidad": 92.0,
-        "valor": 3.1
+        "momentum": 96.5,
+        "tendencia": 97.8,
+        "baja_vol": 59.1,
+        "liquidez": 87.2,
+        "calidad": 94.1,
+        "valor": 9.8
       },
-      "nombre": "Motorola Solutions, Inc.",
-      "industria": "Communication Equipment"
+      "nombre": "Amgen Inc.",
+      "industria": "Drug Manufacturers - General"
     },
     {
       "ticker": "ABBV",
-      "score": 79.7,
+      "score": 80.9,
       "sector": "Healthcare",
       "sub_scores": {
-        "momentum": 84.3,
+        "momentum": 87.6,
         "tendencia": 99.6,
-        "baja_vol": 86.2,
-        "liquidez": 89.4,
+        "baja_vol": 88.0,
+        "liquidez": 89.6,
         "calidad": 82.7,
         "valor": 1.8
       },
@@ -48,133 +63,148 @@
       "industria": "Drug Manufacturers - General"
     },
     {
-      "ticker": "KO",
-      "score": 79.5,
-      "sector": "Consumer Defensive",
-      "sub_scores": {
-        "momentum": 83.3,
-        "tendencia": 83.9,
-        "baja_vol": 95.7,
-        "liquidez": 90.8,
-        "calidad": 82.4,
-        "valor": 19.3
-      },
-      "nombre": "The Coca-Cola Company",
-      "industria": "Beverages - Non-Alcoholic"
-    },
-    {
-      "ticker": "TRV",
-      "score": 79.3,
-      "sector": "Financial Services",
-      "sub_scores": {
-        "momentum": 92.9,
-        "tendencia": 74.7,
-        "baja_vol": 92.5,
-        "liquidez": 65.8,
-        "calidad": 63.1,
-        "valor": 65.4
-      },
-      "nombre": "The Travelers Companies, Inc.",
-      "industria": "Insurance - Property & Casualty"
-    },
-    {
       "ticker": "ADP",
-      "score": 79.2,
+      "score": 80.4,
       "sector": "Technology",
       "sub_scores": {
-        "momentum": 89.0,
+        "momentum": 91.0,
         "tendencia": 98.8,
-        "baja_vol": 74.1,
+        "baja_vol": 78.0,
         "liquidez": 70.7,
         "calidad": 92.9,
-        "valor": 6.5
+        "valor": 6.7
       },
       "nombre": "Automatic Data Processing, Inc.",
       "industria": "Software - Application"
     },
     {
       "ticker": "MA",
-      "score": 79.1,
+      "score": 80.3,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 87.2,
-        "tendencia": 83.1,
-        "baja_vol": 81.5,
+        "momentum": 90.4,
+        "tendencia": 83.5,
+        "baja_vol": 82.7,
         "liquidez": 90.6,
         "calidad": 99.0,
-        "valor": 1.4
+        "valor": 1.6
       },
       "nombre": "Mastercard Incorporated",
       "industria": "Credit Services"
     },
     {
       "ticker": "CME",
-      "score": 78.6,
+      "score": 80.2,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 77.6,
+        "momentum": 81.9,
         "tendencia": 93.7,
-        "baja_vol": 80.2,
-        "liquidez": 67.0,
+        "baja_vol": 81.3,
+        "liquidez": 68.8,
         "calidad": 87.1,
-        "valor": 47.9
+        "valor": 47.5
       },
       "nombre": "CME Group Inc.",
       "industria": "Financial Data & Stock Exchanges"
     },
     {
-      "ticker": "V",
-      "score": 78.6,
+      "ticker": "MSI",
+      "score": 80.2,
+      "sector": "Technology",
+      "sub_scores": {
+        "momentum": 96.1,
+        "tendencia": 81.3,
+        "baja_vol": 94.3,
+        "liquidez": 69.0,
+        "calidad": 92.0,
+        "valor": 3.1
+      },
+      "nombre": "Motorola Solutions, Inc.",
+      "industria": "Communication Equipment"
+    },
+    {
+      "ticker": "KO",
+      "score": 80.1,
+      "sector": "Consumer Defensive",
+      "sub_scores": {
+        "momentum": 84.9,
+        "tendencia": 84.5,
+        "baja_vol": 95.5,
+        "liquidez": 91.0,
+        "calidad": 82.4,
+        "valor": 19.1
+      },
+      "nombre": "The Coca-Cola Company",
+      "industria": "Beverages - Non-Alcoholic"
+    },
+    {
+      "ticker": "TRV",
+      "score": 79.6,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 89.8,
+        "momentum": 93.9,
+        "tendencia": 74.9,
+        "baja_vol": 92.5,
+        "liquidez": 65.4,
+        "calidad": 63.1,
+        "valor": 65.6
+      },
+      "nombre": "The Travelers Companies, Inc.",
+      "industria": "Insurance - Property & Casualty"
+    },
+    {
+      "ticker": "V",
+      "score": 79.2,
+      "sector": "Financial Services",
+      "sub_scores": {
+        "momentum": 91.6,
         "tendencia": 73.9,
-        "baja_vol": 82.7,
-        "liquidez": 95.5,
+        "baja_vol": 83.7,
+        "liquidez": 94.7,
         "calidad": 95.5,
-        "valor": 6.3
+        "valor": 5.7
       },
       "nombre": "Visa Inc.",
       "industria": "Credit Services"
     },
     {
-      "ticker": "AAPL",
-      "score": 78.3,
-      "sector": "Technology",
+      "ticker": "MAR",
+      "score": 78.7,
+      "sector": "Consumer Cyclical",
       "sub_scores": {
-        "momentum": 68.4,
-        "tendencia": 99.8,
-        "baja_vol": 86.8,
-        "liquidez": 99.4,
-        "calidad": 97.6,
-        "valor": 2.4
+        "momentum": 92.5,
+        "tendencia": 83.3,
+        "baja_vol": 86.2,
+        "liquidez": 69.5,
+        "calidad": 94.7,
+        "valor": 2.2
       },
-      "nombre": "Apple Inc.",
-      "industria": "Consumer Electronics"
+      "nombre": "Marriott International, Inc.",
+      "industria": "Lodging"
     },
     {
       "ticker": "CB",
-      "score": 77.6,
+      "score": 78.4,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 77.4,
+        "momentum": 79.8,
         "tendencia": 94.7,
         "baja_vol": 96.7,
-        "liquidez": 66.8,
+        "liquidez": 68.6,
         "calidad": 42.2,
-        "valor": 78.8
+        "valor": 78.4
       },
       "nombre": "Chubb Limited",
       "industria": "Insurance - Property & Casualty"
     },
     {
       "ticker": "LLY",
-      "score": 77.5,
+      "score": 78.0,
       "sector": "Healthcare",
       "sub_scores": {
-        "momentum": 92.7,
-        "tendencia": 83.5,
-        "baja_vol": 57.0,
+        "momentum": 93.7,
+        "tendencia": 84.1,
+        "baja_vol": 57.8,
         "liquidez": 97.1,
         "calidad": 96.3,
         "valor": 2.6
@@ -183,124 +213,94 @@
       "industria": "Drug Manufacturers - General"
     },
     {
-      "ticker": "AMGN",
-      "score": 77.1,
-      "sector": "Healthcare",
-      "sub_scores": {
-        "momentum": 93.3,
-        "tendencia": 97.6,
-        "baja_vol": 38.9,
-        "liquidez": 87.0,
-        "calidad": 94.1,
-        "valor": 9.8
-      },
-      "nombre": "Amgen Inc.",
-      "industria": "Drug Manufacturers - General"
-    },
-    {
-      "ticker": "MAR",
-      "score": 76.8,
-      "sector": "Consumer Cyclical",
-      "sub_scores": {
-        "momentum": 86.6,
-        "tendencia": 82.9,
-        "baja_vol": 85.7,
-        "liquidez": 69.2,
-        "calidad": 94.7,
-        "valor": 2.2
-      },
-      "nombre": "Marriott International, Inc.",
-      "industria": "Lodging"
-    },
-    {
       "ticker": "DIS",
-      "score": 76.3,
+      "score": 77.2,
       "sector": "Communication Services",
       "sub_scores": {
-        "momentum": 89.2,
+        "momentum": 92.7,
         "tendencia": 91.4,
-        "baja_vol": 77.6,
+        "baja_vol": 76.4,
         "liquidez": 88.6,
         "calidad": 21.8,
-        "valor": 75.2
+        "valor": 75.4
       },
       "nombre": "The Walt Disney Company",
       "industria": "Entertainment"
     },
     {
-      "ticker": "CPAY",
-      "score": 76.1,
-      "sector": "Technology",
-      "sub_scores": {
-        "momentum": 95.5,
-        "tendencia": 93.3,
-        "baja_vol": 69.2,
-        "liquidez": 28.1,
-        "calidad": 86.7,
-        "valor": 25.5
-      },
-      "nombre": "Corpay, Inc.",
-      "industria": "Software - Infrastructure"
-    },
-    {
-      "ticker": "MO",
-      "score": 75.4,
-      "sector": "Consumer Defensive",
-      "sub_scores": {
-        "momentum": 81.5,
-        "tendencia": 81.7,
-        "baja_vol": 80.9,
-        "liquidez": 64.0,
-        "calidad": 94.9,
-        "valor": 18.3
-      },
-      "nombre": "Altria Group, Inc.",
-      "industria": "Tobacco"
-    },
-    {
       "ticker": "PG",
-      "score": 75.4,
+      "score": 76.6,
       "sector": "Consumer Defensive",
       "sub_scores": {
-        "momentum": 80.9,
-        "tendencia": 79.2,
-        "baja_vol": 87.0,
+        "momentum": 83.9,
+        "tendencia": 79.8,
+        "baja_vol": 88.4,
         "liquidez": 89.2,
         "calidad": 69.0,
-        "valor": 29.5
+        "valor": 29.9
       },
       "nombre": "The Procter & Gamble Company",
       "industria": "Household & Personal Products"
+    },
+    {
+      "ticker": "HLT",
+      "score": 76.3,
+      "sector": "Consumer Cyclical",
+      "sub_scores": {
+        "momentum": 85.3,
+        "tendencia": 87.0,
+        "baja_vol": 81.9,
+        "liquidez": 67.4,
+        "calidad": 94.5,
+        "valor": 1.4
+      },
+      "nombre": "Hilton Worldwide Holdings Inc.",
+      "industria": "Lodging"
+    },
+    {
+      "ticker": "ICE",
+      "score": 76.2,
+      "sector": "Financial Services",
+      "sub_scores": {
+        "momentum": 80.0,
+        "tendencia": 86.2,
+        "baja_vol": 74.9,
+        "liquidez": 64.4,
+        "calidad": 79.2,
+        "valor": 53.6
+      },
+      "nombre": "Intercontinental Exchange, Inc.",
+      "industria": "Financial Data & Stock Exchanges"
+    },
+    {
+      "ticker": "MO",
+      "score": 75.8,
+      "sector": "Consumer Defensive",
+      "sub_scores": {
+        "momentum": 82.3,
+        "tendencia": 82.1,
+        "baja_vol": 80.7,
+        "liquidez": 64.8,
+        "calidad": 94.9,
+        "valor": 18.5
+      },
+      "nombre": "Altria Group, Inc.",
+      "industria": "Tobacco"
     },
     {
       "ticker": "AWK",
       "score": 75.0,
       "sector": "Utilities",
       "sub_scores": {
-        "momentum": 79.6,
+        "momentum": 80.7,
         "tendencia": 96.9,
-        "baja_vol": 82.9,
-        "liquidez": 38.7,
+        "baja_vol": 81.1,
+        "liquidez": 37.5,
         "calidad": 61.2,
-        "valor": 62.5
+        "valor": 63.1
       },
       "nombre": "American Water Works Company, Inc.",
       "industria": "Utilities - Regulated Water"
-    },
-    {
-      "ticker": "CL",
-      "score": 74.5,
-      "sector": "Consumer Defensive",
-      "sub_scores": {
-        "momentum": 75.2,
-        "tendencia": 93.9,
-        "baja_vol": 80.4,
-        "liquidez": 61.9,
-        "calidad": 98.6,
-        "valor": 0.8
-      },
-      "nombre": "Colgate-Palmolive Company",
-      "industria": "Household & Personal Products"
     }
   ]
 }
