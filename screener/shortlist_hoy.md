@@ -1,4 +1,4 @@
-# Shortlist del día — 2026-12-15 09:44 UTC
+# Shortlist del día — 2026-12-16 05:45 UTC
 
 Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
@@ -32,13 +32,13 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 16%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-03-01
-- Movimiento esperado: ±$0.18 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.70 (~0.1%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $1,595 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $1,057 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $575.95 (strike + prima pagada)
+- Breakeven: $570.57 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -67,17 +67,17 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 1%
 - Volatilidad histórica: 28%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-02
-- Movimiento esperado: ±$0.04 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$1.18 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $2,190 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $1,630 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $496.90 (strike + prima pagada)
+- Breakeven: $491.30 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -106,11 +106,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 1%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$0.21 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$1.64 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
@@ -145,17 +145,17 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 1%
 - Volatilidad histórica: 18%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$0.63 (~0.1%) hacia el vencimiento del 2027-01-15 (31 días)
+- Movimiento esperado: ±$1.24 (~0.2%) hacia el vencimiento del 2027-01-15 (30 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $1,910 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $1,182 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $569.10 (strike + prima pagada)
+- Breakeven: $561.82 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -184,11 +184,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 1%
 - Volatilidad histórica: 22%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-26
-- Movimiento esperado: ±$0.14 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$1.07 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
@@ -199,46 +199,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 6. CME Group Inc. (CME) — 82/100
-*Financial Data & Stock Exchanges*
-
-¿Por qué el modelo encontró esta empresa?
-- El precio se mantiene claramente por encima de sus promedios de largo plazo: la tendencia alcista es muy clara.
-- El negocio es muy rentable — gana mucho dinero sobre el capital que usa, una de las más sólidas de su sector.
-- Se mueve con relativamente poca volatilidad.
-
-**¿Qué deberías investigar?**
-
-- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de CME Group Inc.?
-- [ ] ¿Los ingresos han estado creciendo en los últimos años?
-- [ ] ¿Cuánta deuda tiene la empresa?
-- [ ] ¿Qué está esperando el consenso de analistas para los próximos trimestres?
-- [ ] ¿Los directivos (insiders) han estado comprando o vendiendo acciones propias?
-- [ ] ¿Los inversionistas institucionales están aumentando o reduciendo su posición?
-- [ ] ¿Quiénes son los competidores más grandes de CME Group Inc. dentro de Financial Data & Stock Exchanges?
-- [ ] ¿Hay noticias importantes de la empresa esta semana?
-- [ ] ¿La valuación actual es cara comparada con su propia historia o con su industria?
-- [ ] ¿Cómo le afectaría un cambio en las tasas de interés?
-- [ ] ¿Qué riesgos debo entender antes de invertir en esta empresa?
-
-**Ideas de opciones para investigar**
-
-- Volatilidad implícita actual: 1%
-- Volatilidad histórica: 22%
-- IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
-- Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$0.80 (~0.3%) hacia el vencimiento del 2027-01-22 (38 días)
-
-*Estrategia posible a investigar: Long Call*
-- Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $1,081 (prima pagada por 1 contrato, 100 acciones)
-- Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $330.81 (strike + prima pagada)
-- Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
-
-**Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
-
-## 7. Automatic Data Processing, Inc. (ADP) — 82/100
+## 6. Automatic Data Processing, Inc. (ADP) — 82/100
 *Software - Application*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -266,13 +227,52 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-27
-- Movimiento esperado: ±$0.00 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.00 (~0.0%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
 - Riesgo máximo: $2,635 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
 - Breakeven: $326.35 (strike + prima pagada)
+- Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
+
+**Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
+
+## 7. CME Group Inc. (CME) — 82/100
+*Financial Data & Stock Exchanges*
+
+¿Por qué el modelo encontró esta empresa?
+- El precio se mantiene claramente por encima de sus promedios de largo plazo: la tendencia alcista es muy clara.
+- El negocio es muy rentable — gana mucho dinero sobre el capital que usa, una de las más sólidas de su sector.
+- Se mueve con relativamente poca volatilidad.
+
+**¿Qué deberías investigar?**
+
+- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de CME Group Inc.?
+- [ ] ¿Los ingresos han estado creciendo en los últimos años?
+- [ ] ¿Cuánta deuda tiene la empresa?
+- [ ] ¿Qué está esperando el consenso de analistas para los próximos trimestres?
+- [ ] ¿Los directivos (insiders) han estado comprando o vendiendo acciones propias?
+- [ ] ¿Los inversionistas institucionales están aumentando o reduciendo su posición?
+- [ ] ¿Quiénes son los competidores más grandes de CME Group Inc. dentro de Financial Data & Stock Exchanges?
+- [ ] ¿Hay noticias importantes de la empresa esta semana?
+- [ ] ¿La valuación actual es cara comparada con su propia historia o con su industria?
+- [ ] ¿Cómo le afectaría un cambio en las tasas de interés?
+- [ ] ¿Qué riesgos debo entender antes de invertir en esta empresa?
+
+**Ideas de opciones para investigar**
+
+- Volatilidad implícita actual: 1%
+- Volatilidad histórica: 22%
+- IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
+- Próximos resultados: 2027-02-03
+- Movimiento esperado: ±$0.78 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
+
+*Estrategia posible a investigar: Long Call*
+- Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
+- Riesgo máximo: $1,081 (prima pagada por 1 contrato, 100 acciones)
+- Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
+- Breakeven: $330.81 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -305,13 +305,13 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 30%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$0.22 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$1.70 (~0.1%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $6,450 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $5,515 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $1429.50 (strike + prima pagada)
+- Breakeven: $1420.15 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -340,11 +340,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 1%
+- Volatilidad implícita actual: 2%
 - Volatilidad histórica: 22%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$1.03 (~0.3%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$2.04 (~0.5%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
@@ -355,7 +355,46 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 10. The Procter & Gamble Company (PG) — 79/100
+## 10. AbbVie Inc. (ABBV) — 79/100
+*Drug Manufacturers - General*
+
+¿Por qué el modelo encontró esta empresa?
+- Ha estado subiendo de forma sostenida durante varios meses — una de las que más ha subido de todo el grupo analizado.
+- Se mueve con muy poca volatilidad comparada con el resto del mercado.
+- Se negocia con muchísimo volumen todos los días, lo que facilita entrar y salir de la posición sin mover el precio.
+
+**¿Qué deberías investigar?**
+
+- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de AbbVie Inc.?
+- [ ] ¿Los ingresos han estado creciendo en los últimos años?
+- [ ] ¿Cuánta deuda tiene la empresa?
+- [ ] ¿Qué está esperando el consenso de analistas para los próximos trimestres?
+- [ ] ¿Los directivos (insiders) han estado comprando o vendiendo acciones propias?
+- [ ] ¿Los inversionistas institucionales están aumentando o reduciendo su posición?
+- [ ] ¿Quiénes son los competidores más grandes de AbbVie Inc. dentro de Drug Manufacturers - General?
+- [ ] ¿Hay noticias importantes de la empresa esta semana?
+- [ ] ¿La valuación actual es cara comparada con su propia historia o con su industria?
+- [ ] ¿Cómo le afectaría un cambio en las tasas de interés?
+- [ ] ¿Qué riesgos debo entender antes de invertir en esta empresa?
+
+**Ideas de opciones para investigar**
+
+- Volatilidad implícita actual: 1%
+- Volatilidad histórica: 20%
+- IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
+- Próximos resultados: 2027-02-03
+- Movimiento esperado: ±$0.71 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
+
+*Estrategia posible a investigar: Long Straddle*
+- Razón: Las opciones están relativamente baratas si se espera un movimiento grande.
+- Riesgo máximo: La suma de las dos primas pagadas (call + put), si el precio no se mueve.
+- Ganancia máxima: Ilimitada al alza; sustancial a la baja (el precio no puede bajar de $0).
+- Breakeven: Dos puntos: strike + prima total pagada (al alza), y strike − prima total pagada (a la baja).
+- Nota educativa: Comprar una call y una put al mismo strike y vencimiento. Gana si el precio se mueve mucho en cualquier dirección; pierde si se queda quieto (ambas primas se erosionan con el tiempo).
+
+**Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
+
+## 11. The Procter & Gamble Company (PG) — 79/100
 *Household & Personal Products*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -383,53 +422,14 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 21%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-22
-- Movimiento esperado: ±$0.05 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.11 (~0.1%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $560 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $455 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $178.10 (strike + prima pagada)
+- Breakeven: $177.05 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
-
-**Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
-
-## 11. AbbVie Inc. (ABBV) — 79/100
-*Drug Manufacturers - General*
-
-¿Por qué el modelo encontró esta empresa?
-- Ha estado subiendo de forma sostenida durante varios meses — una de las que más ha subido de todo el grupo analizado.
-- Se mueve con muy poca volatilidad comparada con el resto del mercado.
-- Se negocia con muchísimo volumen todos los días, lo que facilita entrar y salir de la posición sin mover el precio.
-
-**¿Qué deberías investigar?**
-
-- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de AbbVie Inc.?
-- [ ] ¿Los ingresos han estado creciendo en los últimos años?
-- [ ] ¿Cuánta deuda tiene la empresa?
-- [ ] ¿Qué está esperando el consenso de analistas para los próximos trimestres?
-- [ ] ¿Los directivos (insiders) han estado comprando o vendiendo acciones propias?
-- [ ] ¿Los inversionistas institucionales están aumentando o reduciendo su posición?
-- [ ] ¿Quiénes son los competidores más grandes de AbbVie Inc. dentro de Drug Manufacturers - General?
-- [ ] ¿Hay noticias importantes de la empresa esta semana?
-- [ ] ¿La valuación actual es cara comparada con su propia historia o con su industria?
-- [ ] ¿Cómo le afectaría un cambio en las tasas de interés?
-- [ ] ¿Qué riesgos debo entender antes de invertir en esta empresa?
-
-**Ideas de opciones para investigar**
-
-- Volatilidad implícita actual: 0%
-- Volatilidad histórica: 20%
-- IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
-- Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$0.18 (~0.1%) hacia el vencimiento del 2027-01-22 (38 días)
-
-*Estrategia posible a investigar: Long Straddle*
-- Razón: Las opciones están relativamente baratas si se espera un movimiento grande.
-- Riesgo máximo: La suma de las dos primas pagadas (call + put), si el precio no se mueve.
-- Ganancia máxima: Ilimitada al alza; sustancial a la baja (el precio no puede bajar de $0).
-- Breakeven: Dos puntos: strike + prima total pagada (al alza), y strike − prima total pagada (a la baja).
-- Nota educativa: Comprar una call y una put al mismo strike y vencimiento. Gana si el precio se mueve mucho en cualquier dirección; pierde si se queda quieto (ambas primas se erosionan con el tiempo).
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
@@ -457,17 +457,17 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 1%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-01
-- Movimiento esperado: ±$0.04 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.33 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $414 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $280 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $136.14 (strike + prima pagada)
+- Breakeven: $134.80 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -496,17 +496,17 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 2%
 - Volatilidad histórica: 22%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-17
-- Movimiento esperado: ±$0.18 (~0.1%) hacia el vencimiento del 2027-01-15 (31 días)
+- Movimiento esperado: ±$0.71 (~0.4%) hacia el vencimiento del 2027-01-15 (30 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $404 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $230 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $164.04 (strike + prima pagada)
+- Breakeven: $162.30 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -539,13 +539,13 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 25%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-04
-- Movimiento esperado: ±$0.45 (~0.3%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.44 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $491 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $390 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $184.91 (strike + prima pagada)
+- Breakeven: $183.90 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
@@ -574,11 +574,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 2%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$0.02 (~0.0%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.38 (~0.5%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
@@ -617,7 +617,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 18%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$0.06 (~0.1%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.06 (~0.1%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Straddle*
 - Razón: Las opciones están relativamente baratas si se espera un movimiento grande.
@@ -656,7 +656,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-10
-- Movimiento esperado: ±$1.93 (~0.5%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$1.80 (~0.5%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
@@ -691,11 +691,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 1%
 - Volatilidad histórica: 21%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$0.42 (~0.1%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.83 (~0.2%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Straddle*
 - Razón: Las opciones están relativamente baratas si se espera un movimiento grande.
@@ -730,11 +730,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 1%
+- Volatilidad implícita actual: 2%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-29
-- Movimiento esperado: ±$0.24 (~0.3%) hacia el vencimiento del 2027-01-22 (38 días)
+- Movimiento esperado: ±$0.48 (~0.5%) hacia el vencimiento del 2027-01-22 (37 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
@@ -769,17 +769,17 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 0%
+- Volatilidad implícita actual: 1%
 - Volatilidad histórica: 22%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-04
-- Movimiento esperado: ±$0.19 (~0.1%) hacia el vencimiento del 2027-01-15 (31 días)
+- Movimiento esperado: ±$0.74 (~0.2%) hacia el vencimiento del 2027-01-15 (30 días)
 
 *Estrategia posible a investigar: Long Call*
 - Razón: Tendencia alcista y primas de opciones relativamente baratas (la volatilidad implícita está por debajo de la histórica).
-- Riesgo máximo: $1,140 (prima pagada por 1 contrato, 100 acciones)
+- Riesgo máximo: $1,150 (prima pagada por 1 contrato, 100 acciones)
 - Ganancia máxima: Ilimitada (sube junto con el precio de la acción).
-- Breakeven: $341.40 (strike + prima pagada)
+- Breakeven: $341.50 (strike + prima pagada)
 - Nota educativa: Comprar una call da el derecho (no la obligación) de comprar 100 acciones al strike antes del vencimiento. Se usa para apostar a que el precio suba, arriesgando solo la prima pagada.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**

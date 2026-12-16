@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-15T09:44:36+00:00",
+  "fecha": "2026-12-16T05:45:53+00:00",
   "universo_escaneado": 492,
   "shortlist": [
     {
@@ -27,7 +27,7 @@
         "baja_vol": 61.1,
         "liquidez": 86.8,
         "calidad": 94.1,
-        "valor": 9.6
+        "valor": 10.0
       },
       "nombre": "Amgen Inc.",
       "industria": "Drug Manufacturers - General"
@@ -57,7 +57,7 @@
         "baja_vol": 95.9,
         "liquidez": 67.6,
         "calidad": 92.0,
-        "valor": 3.1
+        "valor": 3.3
       },
       "nombre": "Motorola Solutions, Inc.",
       "industria": "Communication Equipment"
@@ -72,10 +72,25 @@
         "baja_vol": 83.5,
         "liquidez": 95.1,
         "calidad": 95.5,
-        "valor": 5.7
+        "valor": 6.1
       },
       "nombre": "Visa Inc.",
       "industria": "Credit Services"
+    },
+    {
+      "ticker": "ADP",
+      "score": 81.6,
+      "sector": "Technology",
+      "sub_scores": {
+        "momentum": 92.7,
+        "tendencia": 99.8,
+        "baja_vol": 79.6,
+        "liquidez": 71.9,
+        "calidad": 92.9,
+        "valor": 7.3
+      },
+      "nombre": "Automatic Data Processing, Inc.",
+      "industria": "Software - Application"
     },
     {
       "ticker": "CME",
@@ -87,25 +102,10 @@
         "baja_vol": 84.1,
         "liquidez": 68.6,
         "calidad": 87.1,
-        "valor": 47.0
+        "valor": 46.6
       },
       "nombre": "CME Group Inc.",
       "industria": "Financial Data & Stock Exchanges"
-    },
-    {
-      "ticker": "ADP",
-      "score": 81.5,
-      "sector": "Technology",
-      "sub_scores": {
-        "momentum": 92.7,
-        "tendencia": 99.8,
-        "baja_vol": 79.6,
-        "liquidez": 71.9,
-        "calidad": 92.9,
-        "valor": 7.1
-      },
-      "nombre": "Automatic Data Processing, Inc.",
-      "industria": "Software - Application"
     },
     {
       "ticker": "LLY",
@@ -138,6 +138,21 @@
       "industria": "Lodging"
     },
     {
+      "ticker": "ABBV",
+      "score": 79.4,
+      "sector": "Healthcare",
+      "sub_scores": {
+        "momentum": 92.9,
+        "tendencia": 81.5,
+        "baja_vol": 91.0,
+        "liquidez": 89.6,
+        "calidad": 82.9,
+        "valor": 1.4
+      },
+      "nombre": "AbbVie Inc.",
+      "industria": "Drug Manufacturers - General"
+    },
+    {
       "ticker": "PG",
       "score": 79.4,
       "sector": "Consumer Defensive",
@@ -147,29 +162,14 @@
         "baja_vol": 89.8,
         "liquidez": 88.6,
         "calidad": 69.0,
-        "valor": 29.1
+        "valor": 29.3
       },
       "nombre": "The Procter & Gamble Company",
       "industria": "Household & Personal Products"
     },
     {
-      "ticker": "ABBV",
-      "score": 79.3,
-      "sector": "Healthcare",
-      "sub_scores": {
-        "momentum": 92.9,
-        "tendencia": 81.5,
-        "baja_vol": 91.0,
-        "liquidez": 89.6,
-        "calidad": 82.7,
-        "valor": 1.4
-      },
-      "nombre": "AbbVie Inc.",
-      "industria": "Drug Manufacturers - General"
-    },
-    {
       "ticker": "DIS",
-      "score": 78.9,
+      "score": 79.0,
       "sector": "Communication Services",
       "sub_scores": {
         "momentum": 94.3,
@@ -177,7 +177,7 @@
         "baja_vol": 80.2,
         "liquidez": 89.4,
         "calidad": 22.0,
-        "valor": 73.5
+        "valor": 73.7
       },
       "nombre": "The Walt Disney Company",
       "industria": "Entertainment"
@@ -199,15 +199,15 @@
     },
     {
       "ticker": "ICE",
-      "score": 78.4,
+      "score": 78.5,
       "sector": "Financial Services",
       "sub_scores": {
         "momentum": 83.5,
         "tendencia": 91.9,
         "baja_vol": 75.2,
         "liquidez": 65.4,
-        "calidad": 79.2,
-        "valor": 53.0
+        "calidad": 79.4,
+        "valor": 53.2
       },
       "nombre": "Intercontinental Exchange, Inc.",
       "industria": "Financial Data & Stock Exchanges"
@@ -222,7 +222,7 @@
         "baja_vol": 82.1,
         "liquidez": 64.4,
         "calidad": 94.9,
-        "valor": 18.7
+        "valor": 19.1
       },
       "nombre": "Altria Group, Inc.",
       "industria": "Tobacco"
@@ -236,8 +236,8 @@
         "tendencia": 65.2,
         "baja_vol": 96.9,
         "liquidez": 91.6,
-        "calidad": 82.4,
-        "valor": 19.1
+        "calidad": 82.7,
+        "valor": 18.7
       },
       "nombre": "The Coca-Cola Company",
       "industria": "Beverages - Non-Alcoholic"
@@ -297,7 +297,7 @@
         "baja_vol": 87.0,
         "liquidez": 40.3,
         "calidad": 96.1,
-        "valor": 3.7
+        "valor": 3.9
       },
       "nombre": "VeriSign, Inc.",
       "industria": "Software - Infrastructure"
