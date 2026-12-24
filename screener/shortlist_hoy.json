@@ -1,16 +1,31 @@
 {
-  "fecha": "2026-12-23T18:50:33+00:00",
+  "fecha": "2026-12-24T18:30:15+00:00",
   "universo_escaneado": 492,
   "shortlist": [
     {
-      "ticker": "BRK-B",
-      "score": 84.7,
+      "ticker": "CME",
+      "score": 84.4,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 80.7,
+        "momentum": 91.4,
+        "tendencia": 95.9,
+        "baja_vol": 87.8,
+        "liquidez": 68.0,
+        "calidad": 86.9,
+        "valor": 48.1
+      },
+      "nombre": "CME Group Inc.",
+      "industria": "Financial Data & Stock Exchanges"
+    },
+    {
+      "ticker": "BRK-B",
+      "score": 84.2,
+      "sector": "Financial Services",
+      "sub_scores": {
+        "momentum": 79.0,
         "tendencia": 97.4,
         "baja_vol": 99.6,
-        "liquidez": 95.7,
+        "liquidez": 95.9,
         "calidad": 43.3,
         "valor": 100.0
       },
@@ -18,31 +33,16 @@
       "industria": "Insurance - Diversified"
     },
     {
-      "ticker": "CME",
-      "score": 83.8,
-      "sector": "Financial Services",
-      "sub_scores": {
-        "momentum": 89.4,
-        "tendencia": 96.1,
-        "baja_vol": 86.6,
-        "liquidez": 69.5,
-        "calidad": 86.9,
-        "valor": 48.3
-      },
-      "nombre": "CME Group Inc.",
-      "industria": "Financial Data & Stock Exchanges"
-    },
-    {
       "ticker": "AMGN",
-      "score": 82.0,
+      "score": 81.6,
       "sector": "Healthcare",
       "sub_scores": {
-        "momentum": 94.3,
+        "momentum": 93.1,
         "tendencia": 98.8,
         "baja_vol": 66.4,
-        "liquidez": 88.0,
+        "liquidez": 87.6,
         "calidad": 94.1,
-        "valor": 10.6
+        "valor": 10.8
       },
       "nombre": "Amgen Inc.",
       "industria": "Drug Manufacturers - General"
@@ -52,12 +52,12 @@
       "score": 81.6,
       "sector": "Technology",
       "sub_scores": {
-        "momentum": 96.7,
-        "tendencia": 87.2,
-        "baja_vol": 95.1,
-        "liquidez": 68.4,
+        "momentum": 96.9,
+        "tendencia": 86.4,
+        "baja_vol": 95.3,
+        "liquidez": 68.8,
         "calidad": 91.8,
-        "valor": 3.1
+        "valor": 3.3
       },
       "nombre": "Motorola Solutions, Inc.",
       "industria": "Communication Equipment"
@@ -69,8 +69,8 @@
       "sub_scores": {
         "momentum": 92.1,
         "tendencia": 99.4,
-        "baja_vol": 78.2,
-        "liquidez": 72.7,
+        "baja_vol": 77.6,
+        "liquidez": 73.5,
         "calidad": 92.9,
         "valor": 7.9
       },
@@ -78,13 +78,28 @@
       "industria": "Software - Application"
     },
     {
-      "ticker": "MA",
-      "score": 80.7,
+      "ticker": "ICE",
+      "score": 80.5,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 89.0,
-        "tendencia": 88.8,
-        "baja_vol": 80.2,
+        "momentum": 89.4,
+        "tendencia": 89.6,
+        "baja_vol": 77.2,
+        "liquidez": 69.7,
+        "calidad": 79.0,
+        "valor": 53.4
+      },
+      "nombre": "Intercontinental Exchange, Inc.",
+      "industria": "Financial Data & Stock Exchanges"
+    },
+    {
+      "ticker": "MA",
+      "score": 80.5,
+      "sector": "Financial Services",
+      "sub_scores": {
+        "momentum": 89.2,
+        "tendencia": 87.8,
+        "baja_vol": 80.0,
         "liquidez": 91.9,
         "calidad": 99.0,
         "valor": 1.4
@@ -93,14 +108,29 @@
       "industria": "Credit Services"
     },
     {
-      "ticker": "ALL",
-      "score": 80.5,
+      "ticker": "V",
+      "score": 80.0,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 81.5,
+        "momentum": 90.6,
+        "tendencia": 80.4,
+        "baja_vol": 82.3,
+        "liquidez": 95.3,
+        "calidad": 95.5,
+        "valor": 5.7
+      },
+      "nombre": "Visa Inc.",
+      "industria": "Credit Services"
+    },
+    {
+      "ticker": "ALL",
+      "score": 79.9,
+      "sector": "Financial Services",
+      "sub_scores": {
+        "momentum": 79.6,
         "tendencia": 99.0,
-        "baja_vol": 73.7,
-        "liquidez": 58.2,
+        "baja_vol": 73.3,
+        "liquidez": 58.7,
         "calidad": 75.1,
         "valor": 80.7
       },
@@ -108,29 +138,14 @@
       "industria": "Insurance - Property & Casualty"
     },
     {
-      "ticker": "V",
-      "score": 80.5,
-      "sector": "Financial Services",
-      "sub_scores": {
-        "momentum": 91.0,
-        "tendencia": 82.1,
-        "baja_vol": 82.5,
-        "liquidez": 95.3,
-        "calidad": 95.5,
-        "valor": 5.9
-      },
-      "nombre": "Visa Inc.",
-      "industria": "Credit Services"
-    },
-    {
       "ticker": "ABBV",
-      "score": 80.1,
+      "score": 78.9,
       "sector": "Healthcare",
       "sub_scores": {
-        "momentum": 84.3,
+        "momentum": 80.7,
         "tendencia": 99.8,
-        "baja_vol": 88.6,
-        "liquidez": 90.2,
+        "baja_vol": 88.2,
+        "liquidez": 89.8,
         "calidad": 82.7,
         "valor": 1.6
       },
@@ -138,133 +153,58 @@
       "industria": "Drug Manufacturers - General"
     },
     {
-      "ticker": "ICE",
-      "score": 79.2,
-      "sector": "Financial Services",
+      "ticker": "PG",
+      "score": 77.7,
+      "sector": "Consumer Defensive",
       "sub_scores": {
-        "momentum": 85.7,
-        "tendencia": 90.2,
-        "baja_vol": 76.8,
-        "liquidez": 67.4,
-        "calidad": 79.0,
-        "valor": 53.6
+        "momentum": 83.7,
+        "tendencia": 84.7,
+        "baja_vol": 89.8,
+        "liquidez": 88.8,
+        "calidad": 69.0,
+        "valor": 29.9
       },
-      "nombre": "Intercontinental Exchange, Inc.",
-      "industria": "Financial Data & Stock Exchanges"
+      "nombre": "The Procter & Gamble Company",
+      "industria": "Household & Personal Products"
     },
     {
       "ticker": "DIS",
       "score": 77.6,
       "sector": "Communication Services",
       "sub_scores": {
-        "momentum": 92.7,
+        "momentum": 91.9,
         "tendencia": 93.5,
-        "baja_vol": 76.6,
-        "liquidez": 89.6,
+        "baja_vol": 78.0,
+        "liquidez": 90.0,
         "calidad": 22.0,
-        "valor": 73.5
+        "valor": 73.7
       },
       "nombre": "The Walt Disney Company",
       "industria": "Entertainment"
     },
     {
-      "ticker": "PG",
-      "score": 77.4,
-      "sector": "Consumer Defensive",
-      "sub_scores": {
-        "momentum": 81.9,
-        "tendencia": 85.9,
-        "baja_vol": 89.4,
-        "liquidez": 89.0,
-        "calidad": 69.0,
-        "valor": 29.7
-      },
-      "nombre": "The Procter & Gamble Company",
-      "industria": "Household & Personal Products"
-    },
-    {
-      "ticker": "VRSN",
-      "score": 76.4,
-      "sector": "Technology",
-      "sub_scores": {
-        "momentum": 93.3,
-        "tendencia": 81.5,
-        "baja_vol": 89.2,
-        "liquidez": 39.3,
-        "calidad": 96.1,
-        "valor": 3.7
-      },
-      "nombre": "VeriSign, Inc.",
-      "industria": "Software - Infrastructure"
-    },
-    {
-      "ticker": "CTAS",
-      "score": 76.3,
-      "sector": "Industrials",
-      "sub_scores": {
-        "momentum": 87.6,
-        "tendencia": 94.7,
-        "baja_vol": 80.7,
-        "liquidez": 60.9,
-        "calidad": 80.2,
-        "valor": 8.1
-      },
-      "nombre": "Cintas Corporation",
-      "industria": "Specialty Business Services"
-    },
-    {
-      "ticker": "CPAY",
-      "score": 76.1,
-      "sector": "Technology",
-      "sub_scores": {
-        "momentum": 96.1,
-        "tendencia": 95.3,
-        "baja_vol": 61.7,
-        "liquidez": 34.0,
-        "calidad": 86.5,
-        "valor": 25.5
-      },
-      "nombre": "Corpay, Inc.",
-      "industria": "Software - Infrastructure"
-    },
-    {
       "ticker": "NDAQ",
-      "score": 76.1,
+      "score": 76.5,
       "sector": "Financial Services",
       "sub_scores": {
-        "momentum": 90.6,
-        "tendencia": 87.0,
-        "baja_vol": 71.1,
-        "liquidez": 50.7,
+        "momentum": 92.3,
+        "tendencia": 85.9,
+        "baja_vol": 71.3,
+        "liquidez": 51.3,
         "calidad": 78.2,
-        "valor": 40.3
+        "valor": 40.5
       },
       "nombre": "Nasdaq, Inc.",
       "industria": "Financial Data & Stock Exchanges"
     },
     {
-      "ticker": "MO",
-      "score": 76.0,
-      "sector": "Consumer Defensive",
-      "sub_scores": {
-        "momentum": 79.4,
-        "tendencia": 88.0,
-        "baja_vol": 77.6,
-        "liquidez": 66.8,
-        "calidad": 94.9,
-        "valor": 20.0
-      },
-      "nombre": "Altria Group, Inc.",
-      "industria": "Tobacco"
-    },
-    {
       "ticker": "AAPL",
-      "score": 75.8,
+      "score": 76.4,
       "sector": "Technology",
       "sub_scores": {
-        "momentum": 73.9,
-        "tendencia": 80.0,
-        "baja_vol": 85.7,
+        "momentum": 77.2,
+        "tendencia": 78.4,
+        "baja_vol": 85.1,
         "liquidez": 99.6,
         "calidad": 97.3,
         "valor": 2.2
@@ -273,34 +213,94 @@
       "industria": "Consumer Electronics"
     },
     {
-      "ticker": "AWK",
-      "score": 75.3,
-      "sector": "Utilities",
+      "ticker": "CTAS",
+      "score": 76.3,
+      "sector": "Industrials",
       "sub_scores": {
-        "momentum": 78.4,
-        "tendencia": 98.4,
-        "baja_vol": 84.3,
-        "liquidez": 38.3,
-        "calidad": 61.2,
-        "valor": 64.0
+        "momentum": 86.2,
+        "tendencia": 94.7,
+        "baja_vol": 83.9,
+        "liquidez": 60.3,
+        "calidad": 80.2,
+        "valor": 8.1
       },
-      "nombre": "American Water Works Company, Inc.",
-      "industria": "Utilities - Regulated Water"
+      "nombre": "Cintas Corporation",
+      "industria": "Specialty Business Services"
+    },
+    {
+      "ticker": "VRSN",
+      "score": 76.3,
+      "sector": "Technology",
+      "sub_scores": {
+        "momentum": 93.7,
+        "tendencia": 79.8,
+        "baja_vol": 89.6,
+        "liquidez": 40.1,
+        "calidad": 96.1,
+        "valor": 3.7
+      },
+      "nombre": "VeriSign, Inc.",
+      "industria": "Software - Infrastructure"
+    },
+    {
+      "ticker": "CPAY",
+      "score": 76.0,
+      "sector": "Technology",
+      "sub_scores": {
+        "momentum": 96.1,
+        "tendencia": 95.3,
+        "baja_vol": 61.1,
+        "liquidez": 34.6,
+        "calidad": 86.5,
+        "valor": 25.1
+      },
+      "nombre": "Corpay, Inc.",
+      "industria": "Software - Infrastructure"
     },
     {
       "ticker": "COR",
-      "score": 75.0,
+      "score": 75.8,
       "sector": "Healthcare",
       "sub_scores": {
-        "momentum": 77.4,
-        "tendencia": 95.7,
-        "baja_vol": 73.9,
-        "liquidez": 59.5,
+        "momentum": 79.2,
+        "tendencia": 95.5,
+        "baja_vol": 74.7,
+        "liquidez": 60.5,
         "calidad": 95.7,
         "valor": 13.0
       },
       "nombre": "Cencora, Inc.",
       "industria": "Medical Distribution"
+    },
+    {
+      "ticker": "AWK",
+      "score": 75.1,
+      "sector": "Utilities",
+      "sub_scores": {
+        "momentum": 77.8,
+        "tendencia": 98.4,
+        "baja_vol": 84.1,
+        "liquidez": 38.7,
+        "calidad": 61.2,
+        "valor": 64.4
+      },
+      "nombre": "American Water Works Company, Inc.",
+      "industria": "Utilities - Regulated Water"
+    },
+    {
+      "ticker": "MO",
+      "score": 74.9,
+      "sector": "Consumer Defensive",
+      "sub_scores": {
+        "momentum": 76.4,
+        "tendencia": 87.2,
+        "baja_vol": 77.4,
+        "liquidez": 67.0,
+        "calidad": 94.9,
+        "valor": 19.8
+      },
+      "nombre": "Altria Group, Inc.",
+      "industria": "Tobacco"
     }
   ]
 }
