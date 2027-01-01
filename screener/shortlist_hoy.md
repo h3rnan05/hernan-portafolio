@@ -1,4 +1,4 @@
-# Shortlist del día — 2026-12-31 19:41 UTC
+# Shortlist del día — 2027-01-01 19:39 UTC
 
 Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
@@ -32,7 +32,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 15%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-03-01
-- Movimiento esperado: ±$33.35 (~5.7%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$33.51 (~5.7%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -43,7 +43,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 2. CME Group Inc. (CME) — 85/100
+## 2. CME Group Inc. (CME) — 84/100
 *Financial Data & Stock Exchanges*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -71,7 +71,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 21%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$27.27 (~8.4%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$26.98 (~8.3%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -106,11 +106,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 35%
+- Volatilidad implícita actual: 37%
 - Volatilidad histórica: 27%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-02
-- Movimiento esperado: ±$50.88 (~10.8%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$53.91 (~11.5%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -145,11 +145,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 30%
+- Volatilidad implícita actual: 32%
 - Volatilidad histórica: 18%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$62.45 (~11.0%) hacia el vencimiento del 2027-02-19 (50 días)
+- Movimiento esperado: ±$65.64 (~11.6%) hacia el vencimiento del 2027-02-19 (49 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -188,7 +188,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-27
-- Movimiento esperado: ±$32.53 (~10.2%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$32.52 (~10.2%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -223,11 +223,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 24%
+- Volatilidad implícita actual: 25%
 - Volatilidad histórica: 24%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-04
-- Movimiento esperado: ±$12.29 (~6.9%) hacia el vencimiento del 2027-01-29 (29 días)
+- Movimiento esperado: ±$12.27 (~6.8%) hacia el vencimiento del 2027-01-29 (28 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -262,11 +262,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 27%
+- Volatilidad implícita actual: 29%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-26
-- Movimiento esperado: ±$37.02 (~8.5%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$39.26 (~9.0%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -301,11 +301,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 26%
+- Volatilidad implícita actual: 27%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$54.42 (~8.2%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$56.30 (~8.5%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -316,7 +316,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 9. The Allstate Corporation (ALL) — 80/100
+## 9. The Allstate Corporation (ALL) — 79/100
 *Insurance - Property & Casualty*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -340,11 +340,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 30%
+- Volatilidad implícita actual: 32%
 - Volatilidad histórica: 25%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$29.47 (~11.2%) hacia el vencimiento del 2027-02-19 (50 días)
+- Movimiento esperado: ±$30.72 (~11.7%) hacia el vencimiento del 2027-02-19 (49 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -383,7 +383,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 21%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$30.82 (~10.6%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$30.44 (~10.5%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -422,7 +422,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 30%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-04
-- Movimiento esperado: ±$14.84 (~10.7%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$14.50 (~10.4%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -433,7 +433,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 12. The Walt Disney Company (DIS) — 79/100
+## 12. The Walt Disney Company (DIS) — 78/100
 *Entertainment*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -457,11 +457,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 30%
+- Volatilidad implícita actual: 34%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-01
-- Movimiento esperado: ±$12.36 (~9.3%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$14.04 (~10.5%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -500,7 +500,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 20%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-22
-- Movimiento esperado: ±$12.73 (~7.4%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$12.97 (~7.5%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -511,7 +511,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 14. Altria Group, Inc. (MO) — 77/100
+## 14. Altria Group, Inc. (MO) — 78/100
 *Tobacco*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -535,11 +535,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 28%
+- Volatilidad implícita actual: 29%
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$6.63 (~8.7%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$6.90 (~9.0%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -574,11 +574,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 31%
+- Volatilidad implícita actual: 32%
 - Volatilidad histórica: 26%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-29
-- Movimiento esperado: ±$20.72 (~9.7%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$21.49 (~10.0%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -613,11 +613,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 34%
+- Volatilidad implícita actual: 36%
 - Volatilidad histórica: 20%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-04
-- Movimiento esperado: ±$43.96 (~12.6%) hacia el vencimiento del 2027-02-19 (50 días)
+- Movimiento esperado: ±$46.35 (~13.2%) hacia el vencimiento del 2027-02-19 (49 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -652,11 +652,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 33%
+- Volatilidad implícita actual: 36%
 - Volatilidad histórica: 26%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-01-28
-- Movimiento esperado: ±$11.65 (~10.2%) hacia el vencimiento del 2027-02-05 (36 días)
+- Movimiento esperado: ±$12.82 (~11.2%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -667,23 +667,23 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 18. Cintas Corporation (CTAS) — 76/100
-*Specialty Business Services*
+## 18. Corpay, Inc. (CPAY) — 76/100
+*Software - Infrastructure*
 
 ¿Por qué el modelo encontró esta empresa?
 - El precio se mantiene claramente por encima de sus promedios de largo plazo: la tendencia alcista es muy clara.
 - Ha estado subiendo de forma sostenida durante varios meses — una de las que más ha subido de todo el grupo analizado.
-- Se mueve con relativamente poca volatilidad.
+- El negocio es muy rentable — gana mucho dinero sobre el capital que usa, una de las más sólidas de su sector.
 
 **¿Qué deberías investigar?**
 
-- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de Cintas Corporation?
+- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de Corpay, Inc.?
 - [ ] ¿Los ingresos han estado creciendo en los últimos años?
 - [ ] ¿Cuánta deuda tiene la empresa?
 - [ ] ¿Qué está esperando el consenso de analistas para los próximos trimestres?
 - [ ] ¿Los directivos (insiders) han estado comprando o vendiendo acciones propias?
 - [ ] ¿Los inversionistas institucionales están aumentando o reduciendo su posición?
-- [ ] ¿Quiénes son los competidores más grandes de Cintas Corporation dentro de Specialty Business Services?
+- [ ] ¿Quiénes son los competidores más grandes de Corpay, Inc. dentro de Software - Infrastructure?
 - [ ] ¿Hay noticias importantes de la empresa esta semana?
 - [ ] ¿La valuación actual es cara comparada con su propia historia o con su industria?
 - [ ] ¿Cómo le afectaría un cambio en las tasas de interés?
@@ -691,11 +691,11 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Ideas de opciones para investigar**
 
-- Volatilidad implícita actual: 25%
-- Volatilidad histórica: 22%
+- Volatilidad implícita actual: 37%
+- Volatilidad histórica: 29%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
-- Próximos resultados: 2027-03-24
-- Movimiento esperado: ±$18.01 (~8.0%) hacia el vencimiento del 2027-02-05 (36 días)
+- Próximos resultados: 2027-02-03
+- Movimiento esperado: ±$62.81 (~13.6%) hacia el vencimiento del 2027-02-19 (49 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
@@ -706,46 +706,7 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 
 **Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
 
-## 19. The Coca-Cola Company (KO) — 76/100
-*Beverages - Non-Alcoholic*
-
-¿Por qué el modelo encontró esta empresa?
-- Se mueve con muy poca volatilidad comparada con el resto del mercado.
-- Se negocia con muchísimo volumen todos los días, lo que facilita entrar y salir de la posición sin mover el precio.
-- Ha estado subiendo de forma sostenida durante varios meses.
-
-**¿Qué deberías investigar?**
-
-- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de The Coca-Cola Company?
-- [ ] ¿Los ingresos han estado creciendo en los últimos años?
-- [ ] ¿Cuánta deuda tiene la empresa?
-- [ ] ¿Qué está esperando el consenso de analistas para los próximos trimestres?
-- [ ] ¿Los directivos (insiders) han estado comprando o vendiendo acciones propias?
-- [ ] ¿Los inversionistas institucionales están aumentando o reduciendo su posición?
-- [ ] ¿Quiénes son los competidores más grandes de The Coca-Cola Company dentro de Beverages - Non-Alcoholic?
-- [ ] ¿Hay noticias importantes de la empresa esta semana?
-- [ ] ¿La valuación actual es cara comparada con su propia historia o con su industria?
-- [ ] ¿Cómo le afectaría un cambio en las tasas de interés?
-- [ ] ¿Qué riesgos debo entender antes de invertir en esta empresa?
-
-**Ideas de opciones para investigar**
-
-- Volatilidad implícita actual: 20%
-- Volatilidad histórica: 18%
-- IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
-- Próximos resultados: 2027-02-09
-- Movimiento esperado: ±$6.01 (~6.4%) hacia el vencimiento del 2027-02-05 (36 días)
-
-*Estrategia posible a investigar: Iron Condor*
-- Razón: La volatilidad implícita alta hace más atractivo vender prima con riesgo definido que comprarla.
-- Riesgo máximo: El ancho del spread (de calls o de puts) menos la prima neta recibida.
-- Ganancia máxima: La prima neta recibida al abrir la posición.
-- Breakeven: Dos puntos: strike corto de puts − prima neta, y strike corto de calls + prima neta.
-- Nota educativa: Vender un spread de calls y un spread de puts alrededor del precio actual. Gana si el precio se queda dentro de un rango hasta el vencimiento; el riesgo queda definido por el ancho de los spreads.
-
-**Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
-
-## 20. Cencora, Inc. (COR) — 76/100
+## 19. Cencora, Inc. (COR) — 76/100
 *Medical Distribution*
 
 ¿Por qué el modelo encontró esta empresa?
@@ -773,7 +734,46 @@ Analicé **492** empresas hoy. **20** pasaron todos los filtros cuantitativos.
 - Volatilidad histórica: 23%
 - IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
 - Próximos resultados: 2027-02-03
-- Movimiento esperado: ±$43.80 (~12.1%) hacia el vencimiento del 2027-02-19 (50 días)
+- Movimiento esperado: ±$43.76 (~12.0%) hacia el vencimiento del 2027-02-19 (49 días)
+
+*Estrategia posible a investigar: Covered Call*
+- Razón: La volatilidad implícita alta encarece las primas de las opciones.
+- Riesgo máximo: El riesgo de tener las 100 acciones (pueden caer a $0), reducido por la prima recibida al vender la call.
+- Ganancia máxima: (Strike vendido − precio de compra de la acción) + prima recibida -- se limita si la acción sube por encima del strike.
+- Breakeven: Precio de compra de la acción − prima recibida.
+- Nota educativa: Vender una call sobre acciones que ya se poseen. Genera ingreso por la prima, pero limita la ganancia si la acción sube mucho por encima del strike vendido.
+
+**Esto NO es una recomendación. Es solo un punto de partida educativo para investigar más a fondo.**
+
+## 20. Cintas Corporation (CTAS) — 76/100
+*Specialty Business Services*
+
+¿Por qué el modelo encontró esta empresa?
+- El precio se mantiene claramente por encima de sus promedios de largo plazo: la tendencia alcista es muy clara.
+- Ha estado subiendo de forma sostenida durante varios meses — una de las que más ha subido de todo el grupo analizado.
+- Se mueve con relativamente poca volatilidad.
+
+**¿Qué deberías investigar?**
+
+- [ ] ¿Cuándo son los próximos resultados trimestrales (earnings) de Cintas Corporation?
+- [ ] ¿Los ingresos han estado creciendo en los últimos años?
+- [ ] ¿Cuánta deuda tiene la empresa?
+- [ ] ¿Qué está esperando el consenso de analistas para los próximos trimestres?
+- [ ] ¿Los directivos (insiders) han estado comprando o vendiendo acciones propias?
+- [ ] ¿Los inversionistas institucionales están aumentando o reduciendo su posición?
+- [ ] ¿Quiénes son los competidores más grandes de Cintas Corporation dentro de Specialty Business Services?
+- [ ] ¿Hay noticias importantes de la empresa esta semana?
+- [ ] ¿La valuación actual es cara comparada con su propia historia o con su industria?
+- [ ] ¿Cómo le afectaría un cambio en las tasas de interés?
+- [ ] ¿Qué riesgos debo entender antes de invertir en esta empresa?
+
+**Ideas de opciones para investigar**
+
+- Volatilidad implícita actual: 32%
+- Volatilidad histórica: 22%
+- IV Rank: No disponible — requiere histórico de IV que el screener no recolecta hoy.
+- Próximos resultados: 2027-03-24
+- Movimiento esperado: ±$22.34 (~9.9%) hacia el vencimiento del 2027-02-05 (35 días)
 
 *Estrategia posible a investigar: Covered Call*
 - Razón: La volatilidad implícita alta encarece las primas de las opciones.
